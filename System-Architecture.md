@@ -14,6 +14,8 @@ The backend exposes an API that allows the client to authenticate and manage geo
 1. GQL API
 2. REST API
 
+The REST API is published as **https://<server>/api/<resource-pieces>** and the GQL API as **https://<server>/gql**.
+
 ## Web application/Static Web Server
 The web application is a single page application that uses the REST API of the system. It can be accessed over HTTPS.
 
