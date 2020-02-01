@@ -1,5 +1,5 @@
 # Logical System Architecture
-The system consists of four main items:
+The system consists of five main items:
 
 1. The backend server, serving the REST and GQL API over HTTPS.
 2. The portal providing the the single page web application for management of the geographical items.
