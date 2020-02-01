@@ -12,4 +12,10 @@ The project is based on Agenda 2030 and the goal of sustainable cities and commu
 A point of interest in the environment that is important for users with special needs that allows them to know in advance if they can visit or use the location for his or her own needs. It can be stairs, elevators, escalators, doors, public restrooms, signs, transient events causing disturbances etc.
 
 ## Content
+1. Introduction
 2. [System Architecture](https://github.com/dnulnets/haccessibility/wiki/System-Architecture)
+3. Physical Architecture
+4. Deployment Architecture
+5. REST API Description
+6. GQL API Description
+7. Administration command line interface
