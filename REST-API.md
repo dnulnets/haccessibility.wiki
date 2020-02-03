@@ -1,4 +1,6 @@
-# Documentation
+# REST API and Portal endpoint documentation
+The single page web application is located at **/index.html**.
+
 The REST interface is located at **/api**. You need to authenticate first to get a token than must be provided when using the other endpoints in the API. The following headers must be set:
 
 ```
