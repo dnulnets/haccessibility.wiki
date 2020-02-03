@@ -17,11 +17,11 @@ The REST API is published as **https://<server>/api/<resource-pieces>** and the 
 ## Web application/Static Web Server
 The web application is a single page application that uses the REST API of the system. It can be accessed over HTTPS and can be run on mobile phones. it does however require access to the GPS on the device.
 
-## Transient Event Handling
+## Transient Event Handler
 The transient event handler subscribes to different topics on the MQTT-broker and translates them into transient geographical items in the database. It is usually different external event sources, such as snow fall, elevators, doors, street sanding and plowing on each topic. For each type of event it has different plugins to handle the translation from the event to a geographical item in the database.
 
 ## Database
-The database is a PostGIS database and handles all users and items.
+The database is a PostGIS database and stores all geographical items and users.
 
 ## Administration tool
 The administration tool is a command line interface that support management of items and users.
