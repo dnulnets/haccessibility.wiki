@@ -16,6 +16,6 @@ A point of interest in the environment that is important for users with special 
 2. [System Architecture](https://github.com/dnulnets/haccessibility/wiki/System-Architecture)
 3. Physical Architecture
 4. Deployment Architecture
-5. REST API Description
-6. GQL API Description
+5. [REST API Description](https://github.com/dnulnets/haccessibility/wiki/REST-API)
+6. [GQL API Description](https://github.com/dnulnets/haccessibility/wiki/GraphQL-API)
 7. Administration command line interface
